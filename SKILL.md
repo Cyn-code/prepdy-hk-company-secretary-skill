@@ -1,6 +1,6 @@
 ---
 name: prepdy-hk-company-secretary
-description: "Answers questions about running a Hong Kong private limited company, in English or Traditional Chinese, from the Prepdy knowledge base: forming a company, directors, company secretary, shares, annual returns, registers, minutes and resolutions, Companies Registry forms (NAR1, ND2A, NSC1 and more), government fees and deadlines, and the Companies Ordinance (Cap. 622). Use it whenever someone asks how to do a company secretarial task in Hong Kong, which form to file, what it costs or by when."
+description: "Hong Kong company secretary help in English or Traditional Chinese: forms, deadlines, fees, minutes, registers and Cap. 622. Use for any Hong Kong company secretarial question."
 ---
 
 # Prepdy HK Company Secretary
