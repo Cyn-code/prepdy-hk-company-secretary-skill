@@ -7,7 +7,7 @@ Each form lists the guides that use it and what to write in each box. Download b
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: IRBR1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -40,7 +40,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: IRBR2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -76,7 +76,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: IRBR5
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -109,7 +109,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NA1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -146,7 +146,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NA2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -182,7 +182,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAA1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -219,7 +219,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAA2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -245,7 +245,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAA3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -271,7 +271,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAA4
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -297,7 +297,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAC3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -332,7 +332,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAC4
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -368,7 +368,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAMA1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -403,7 +403,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAMA2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -429,7 +429,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAMA3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -455,7 +455,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAMA4
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -481,7 +481,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAMA5
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -507,7 +507,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAMA6
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -533,7 +533,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NAR1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -590,7 +590,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: ND2A
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -641,7 +641,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: ND2B
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -683,7 +683,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: ND4
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -722,7 +722,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: ND5
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -761,7 +761,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: ND7
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -796,7 +796,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: ND8
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -831,7 +831,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NDB1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -868,7 +868,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NDR1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -908,7 +908,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NM1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -948,7 +948,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NM2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -988,7 +988,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NM3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1014,7 +1014,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NM4
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1040,7 +1040,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NM5
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1077,7 +1077,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NM6
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1103,7 +1103,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NM7
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1129,7 +1129,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NM8
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1155,7 +1155,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NM9
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1181,7 +1181,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NMEM1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1217,7 +1217,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1257,7 +1257,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN10
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1284,7 +1284,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN11
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1310,7 +1310,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN12
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1336,7 +1336,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN13
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1362,7 +1362,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN14
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1388,7 +1388,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN15
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1414,7 +1414,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN16
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1440,7 +1440,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1466,7 +1466,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1493,7 +1493,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN5
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1519,7 +1519,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN6
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1546,7 +1546,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN7
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1573,7 +1573,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN8
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1600,7 +1600,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN8C
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1627,7 +1627,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NN9
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1654,7 +1654,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NNC1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1698,7 +1698,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NNC1G
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1736,7 +1736,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NNC2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1774,7 +1774,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NNC3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1810,7 +1810,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NNC3RD
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1836,7 +1836,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NNC6
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1877,7 +1877,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NR1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1916,7 +1916,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NR2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1960,7 +1960,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NR3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -1986,7 +1986,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NR4
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2023,7 +2023,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NRC1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2049,7 +2049,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NRC2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2075,7 +2075,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NRC3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2101,7 +2101,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2143,7 +2143,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC11
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2181,7 +2181,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC13
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2207,7 +2207,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC14
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2233,7 +2233,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC15
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2270,7 +2270,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC16
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2296,7 +2296,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC17
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2333,7 +2333,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC18
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2359,7 +2359,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC19
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2397,7 +2397,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2434,7 +2434,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC20
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2460,7 +2460,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC21
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2486,7 +2486,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2512,7 +2512,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NSC9
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2547,7 +2547,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NW1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2583,7 +2583,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NW2
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2609,7 +2609,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NW3
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2635,7 +2635,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NW4
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2661,7 +2661,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NW5
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English
@@ -2687,7 +2687,7 @@ See the procedure notes above and `04 Deadlines and fees/`.
 - Page (English): https://www.cr.gov.hk/en/forms/specified.htm
 - 網頁（中文）: https://www.cr.gov.hk/tc/forms/specified.htm
 - Also called / 又稱: NW6
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Companies Registry page: https://www.cr.gov.hk/en/forms/specified.htm
 
 ### English

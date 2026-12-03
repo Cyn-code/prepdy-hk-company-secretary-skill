@@ -1,6 +1,6 @@
 # Index of the Prepdy knowledge base | 知識庫索引
 
-Generated from knowledge.json on 2026-12-02T08:08:36. Use this file to find the right guide, form, fee or term.
+Generated from knowledge.json on 2026-12-03T14:38:44. Use this file to find the right guide, form, fee or term.
 
 ## Guides by stage | 按階段分類的指南
 

@@ -2,7 +2,7 @@
 
 - Page (English): https://www.prepdy.com/guide-annual-general-meeting.html
 - 網頁（中文）: https://www.prepdy.com/guide-annual-general-meeting_zh.html
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Stage / 階段: Every year | 每年事項
 - Free minutes and resolutions templates (download from the guide page, section "Minutes and resolutions") / 免費會議紀錄及決議範本（於指南網頁下載）: call annual general meeting, dispense with annual general meetings, minutes of annual general meeting, notice of annual general meeting, written resolutions in place of agm
 

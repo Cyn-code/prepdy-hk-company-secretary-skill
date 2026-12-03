@@ -2,7 +2,7 @@
 
 - Page (English): https://www.prepdy.com/guide-transfer-shares.html
 - 網頁（中文）: https://www.prepdy.com/guide-transfer-shares_zh.html
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Stage / 階段: Shares and shareholders | 股份及股東
 - Free minutes and resolutions templates (download from the guide page, section "Minutes and resolutions") / 免費會議紀錄及決議範本（於指南網頁下載）: approve transfer of shares members, approve transfer of shares, bought and sold notes, instrument of transfer, share certificate
 
@@ -57,7 +57,7 @@ Companies Ordinance (Cap. 622):
 | [s.155(2)](https://www.elegislation.gov.hk/hk/cap622!en) | For a private company, the time is 2 months after the day when the company gets the transfer |
 | [s.627(2)](https://www.elegislation.gov.hk/hk/cap622!en) | The register of members must show the date when a person becomes a member and the date when a person stops as a member |
 
-Stamp Duty Ordinance (Cap. 117): stamp duty is paid on the bought note, the sold note and the instrument of transfer.
+Stamp Duty Ordinance (Cap. 117): stamp duty is paid on the bought note, the sold note and the instrument of transfer. Since 17 November 2023 the rate is 0.1% of the price or the value (whichever is higher) on each of the bought note and the sold note, plus HK$5 on the instrument of transfer (check the IRD Stamp Office for the latest rate).
 
 Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). These rules apply if the articles of the company use the model articles:
 
@@ -118,7 +118,7 @@ Model Articles for Private Companies Limited by Shares (Cap. 622H, Schedule 2). 
 | [第155(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 就私人公司而言，時限是公司收到轉讓當日後的2個月 |
 | [第627(2)條](https://www.elegislation.gov.hk/hk/cap622!zh-Hant-HK) | 股東登記冊必須顯示某人成為股東的日期及停任股東的日期 |
 
-《印花稅條例》(第117章)：買入單據、賣出單據及轉讓文書須繳付印花稅。
+《印花稅條例》(第117章)：買入單據、賣出單據及轉讓文書須繳付印花稅。自2023年11月17日起，買入單據及賣出單據各按代價或價值（以較高者為準）的0.1%計算，轉讓文書另加 HK$5（最新稅率請向稅務局印花稅署查核）。
 
 《私人股份有限公司的章程細則範本》(第622H章附表2)。如公司的章程細則採用章程細則範本，以下規則適用：
 

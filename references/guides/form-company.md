@@ -3,7 +3,7 @@
 - Page (English): https://www.prepdy.com/guide-form-company.html
 - 網頁（中文）: https://www.prepdy.com/guide-form-company_zh.html
 - Forms / 表格: NNC1, NNC3, IRBR1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Stage / 階段: Set up your company | 成立公司
 
 ### English

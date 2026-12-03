@@ -39,7 +39,7 @@ Arranging board and general meetings, preparing minutes, keeping the statutory r
 - Page (English): https://www.prepdy.com/learn-cdd.html
 - 網頁（中文）: https://www.prepdy.com/learn-cdd_zh.html
 - Also called / 又稱: CDD, KYC, 客戶盡職審查
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 
 ### English
 
@@ -50,13 +50,11 @@ Customer due diligence (CDD) means checking who our clients are before we act fo
 #### What we ask for
 
 - Passport or ID card and address proof of each director, shareholder and ultimate owner
-- A short video call to confirm identity
-- For company shareholders, the ownership chain up to the individuals
+- We will tell you if any other document is needed
 
 #### Why it is required
 
 - The law requires every TCSP licensee to check clients before starting and to keep the records.
-- The check is repeated from time to time, so we may ask for updated documents.
 - More complex structures (several layers of companies, offshore entities) need more checks and are quoted separately.
 
 ### 中文（繁體）
@@ -68,13 +66,11 @@ Customer due diligence (CDD) means checking who our clients are before we act fo
 #### 我們需要的資料
 
 - 每名董事、股東及最終擁有人的護照或身份證及住址證明
-- 簡短的視像通話以核實身份
-- 如股東是公司，提供直至個人的擁有權架構
+- 如需其他文件，我們會通知您
 
 #### 為何需要
 
 - 法例規定每名持牌人在開始服務前必須核實客戶身份，並保存紀錄。
-- 審查會不時重複進行，我們或會要求您提供更新的文件。
 - 較複雜的架構（多層公司、離岸實體）需要更多審查，費用另議。
 
 ## Designated representative for the SCR | 重要控制人登記冊指定代表

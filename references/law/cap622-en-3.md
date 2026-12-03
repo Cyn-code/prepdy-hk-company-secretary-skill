@@ -1258,6 +1258,197 @@ person to whom a document or information is sent or supplied
 by a company, means the debenture holders of the company
 ranking equally for all purposes with the person.
 
+## Cap. 622 s.833A Communication by means of website regarded, on one-off notification, as having been agreed to
+
+(1)
+Subsection (2)—
+(a)
+applies for the purposes of section 833(3)(a)(i); and
+(b)
+applies if the person referred to in section 833(3)(a)(i) is
+a member of the company referred to in that section.
+(2)
+Subject to section 833B(2), the person is to be regarded as
+having agreed that the document or information (referred to in
+section 833(3)(a)(i)) may be sent or supplied by the company
+to the person by making it available on a website if—
+(a)
+the articles of the company contain a provision to the
+effect that documents or information generally may be so
+sent or supplied by the company to its members; and
+(b)
+subject to section 833B(1), the company has individually
+sent to the person a one-off notification that complies
+with subsection (5) and (if applicable) subsection (6).
+(3)
+Subsection (4)—
+(a)
+applies for the purposes of section 833(3)(a)(i); and
+(b)
+applies if the person referred to in section 833(3)(a)(i) is
+a debenture holder of the company referred to in that
+section.
+(4)
+Subject to section 833B(2), the person is to be regarded as
+having agreed that the document or information (referred to in
+section 833(3)(a)(i)) may be sent or supplied by the company
+to the person by making it available on a website if—
+(a)
+the instrument creating the debenture contains a
+provision to the effect, or the equivalent debenture
+holders (as defined by section 833(13)) have resolved in
+accordance with the provisions of that instrument, that
+documents or information generally may be so sent or
+supplied by the company to those holders; and
+(b)
+subject to section 833B(1), the company has individually
+sent to the person a one-off notification that complies
+with subsection (5) and (if applicable) subsection (6).
+(5)
+The one-off notification specified for the purposes of
+subsections (2)(b) and (4)(b) must contain the following
+matters—
+(a)
+the arrangements under which documents or information
+generally may be sent or supplied by the company to its
+members or debenture holders (as the case requires) by
+making them available on a website;
+(b)
+the address of the website;
+(c)
+the place on the website where those documents or
+information may be accessed;
+(d)
+how to access those documents or information;
+(e)
+a statement of—
+(i)
+the person’s right to request documents or
+information to be sent or supplied in electronic
+form under section 833C; and
+(ii)
+the person’s right to request documents or
+information to be sent or supplied in hard copy
+form under section 837.
+(6)
+Also, the one-off notification must contain an invitation
+specified in subsection (7) if the person—
+(a)
+has not agreed generally that any document or
+information may be sent or supplied in electronic form
+by the company to the person for the purposes of section
+831(3)(a);
+(b)
+has agreed generally that any document or information
+may be sent or supplied in electronic form by the
+company to the person for the purposes of section 831(3)
+(a) but the agreement has been revoked under section
+831(4); or
+(c)
+has not specified an address to which any document or
+information may be sent or supplied by electronic means
+to the person for the purposes of section 831(3)(b)(i).
+(7)
+The invitation specified for the purposes of subsection (6) is
+an invitation to the person—
+(a)
+to agree generally that any document or information may
+be sent or supplied in electronic form by the company to
+the person for the purposes of section 831(3)(a); and
+(b)
+to specify an address to which any document or
+information may be sent or supplied by electronic means
+to the person for the purposes of section 831(3)(b)(i).
+(8)
+Subsection (9) applies if an agreement is regarded under
+subsection (2) or (4) as having been given by the person.
+(9)
+Section 833(3)(c) does not apply in relation to the person if—
+(a)
+the company is a listed company; or
+(b)
+where the company is an unlisted company—
+(i)
+the person has agreed that the document or
+information may be sent or supplied by the
+company to the person by making it available on a
+website without any notification under section
+833(3)(c); and
+(ii)
+the person has not revoked the agreement.
+(10)
+The person has not revoked the agreement for the purposes of
+subsection (9)(b)(ii) unless the person has given the company
+a notice of revocation of not less than the period specified in
+section 822.
+(Added 1 of 2025 s. 20)
+
+## Cap. 622 s.833B Cases where notifications and requests not required, and communication by means of website not regarded as having
+
+been agreed to, for purposes of sections 833 and 833A
+(1)
+Sections 833(3)(c), (4)(b) and (c) and (5)(b) and (c) and
+833A(2)(b) and (4)(b) do not apply in relation to the person
+referred to in section 833(3)(a)(i) if—
+(a)
+the person—
+(i)
+where the person is not a company—
+(A)
+has not agreed that the document or
+information may be sent or supplied to the
+person in electronic form for the purposes of
+section 831(3)(a)(i); or
+(B)
+has not specified an address to which the
+document or information may be sent or
+supplied to the person for the purposes of
+section 831(3)(b)(i)(A); or
+(ii)
+where the person is a company—
+(A)
+has not so agreed;
+(B)
+has not specified such an address; or
+(C)
+is not regarded under this Ordinance as having
+so agreed or is not regarded under this
+Ordinance as having specified such an
+address; and
+(b)
+any document or information has been sent or supplied,
+in hard copy form, by the company to the person by post
+to an address specified for the purposes of section 832(2)
+(b), and it has been returned by the post office as
+undeliverable at the address.
+(2)
+For the purposes of sections 833(4) and (5) and 833A(2) and
+(4), the person is not to be regarded as having agreed that the
+document or information may be sent or supplied by the
+company to the person by making it available on a website if
+—
+(a)
+in the case of section 833(4), except where section
+833(4)(b) does not apply because of subsection (1), it is
+proved that the person has not received the request under
+section 833(4)(b);
+(b)
+in the case of section 833(5), except where section
+833(5)(b) does not apply because of subsection (1), it is
+proved that the person has not received the request under
+section 833(5)(b);
+(c)
+in the case of section 833A(2), except where section
+833A(2)(b) does not apply because of subsection (1), it is
+proved that the person has not received the one-off
+notification under section 833A(2)(b); and
+(d)
+in the case of section 833A(4), except where section
+833A(4)(b) does not apply because of subsection (1), it is
+proved that the person has not received the one-off
+notification under section 833A(4)(b).
+(Added 1 of 2025 s. 20)
+
 ## Cap. 622 s.835 Joint holders of shares or debentures
 
 (1)

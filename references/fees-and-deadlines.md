@@ -38,13 +38,13 @@ A private company pays HK$105 if it files its Annual Return within 42 days after
 
 - Page (English): https://www.prepdy.com/fees.html#incorporation
 - 網頁（中文）: https://www.prepdy.com/fees_zh.html#incorporation
-- Last verified / 最後核實: 2026-11-27
+- Last verified / 最後核實: 2026-12-03
 
 ### English
 
 #### Summary
 
-The Companies Registry charges HK$1,545 to incorporate a private company limited by shares electronically, or HK$1,720 on paper. A one-year Business Registration fee of HK$2,200 is paid with it. Prepdy's package shows the HK$1,545 as "company registration HK$1,280 + incorporation form filing HK$265".
+The Companies Registry charges HK$1,545 to incorporate a private company limited by shares electronically, or HK$1,720 on paper. The Business Registration fee and levy for a one-year certificate (HK$2,350 from 1 April 2026: HK$2,200 fee + HK$150 levy) is paid with it. If the application is not successful, the Registry refunds HK$1,280 of the electronic fee (HK$1,425 of the paper fee).
 
 #### Amounts
 
@@ -52,14 +52,15 @@ The Companies Registry charges HK$1,545 to incorporate a private company limited
 | --- | --- |
 | Incorporation, electronic | 1,545 |
 | Incorporation, hard copy | 1,720 |
-| Business Registration, 1 year (IRD) | 2,200 |
+| Business Registration, 1 year, fee + levy (IRD, from 1 April 2026) | 2,350 |
+| Business Registration, 3 years, fee + levy (IRD, from 1 April 2026) | 6,170 |
 | Change of company name | 295 |
 
 ### 中文（繁體）
 
 #### 摘要
 
-以電子方式成立私人股份有限公司，公司註冊處收費 HK$1,545；以紙本提交則為 HK$1,720。另須同時繳付一年商業登記費 HK$2,200。
+以電子方式成立私人股份有限公司，公司註冊處收費 HK$1,545；以紙本提交則為 HK$1,720。另須同時繳付一年商業登記費及徵費 HK$2,350（2026年4月1日起：登記費 HK$2,200 加徵費 HK$150）。如申請不成功，公司註冊處會退回電子申請費中的 HK$1,280（紙本申請退回 HK$1,425）。
 
 ## Notify changes of directors and company secretary within 15 days | 董事及公司秘書變更須於15日內通知
 

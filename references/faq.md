@@ -26,13 +26,13 @@ Prepdy Limited 為持牌信託或公司服務提供者（牌照號碼：TC009469
 
 - Page (English): https://www.prepdy.com/faq.html#faq-02
 - 網頁（中文）: https://www.prepdy.com/faq_zh.html#faq-02
-- Last verified / 最後核實: 2026-11-27
+- Last verified / 最後核實: 2026-12-03
 
 ### English
 
 #### Answer
 
-HK$8,000 all-inclusive, with no hidden charges. This covers government fees of HK$3,745 (company registration HK$1,280, incorporation form filing HK$265 and one-year Business Registration HK$2,200), document preparation and submission (HK$1,800), the first-year company secretary service at a discounted HK$1,255, and customer due diligence (HK$1,200).
+HK$8,000 all-inclusive, with no hidden charges. This covers government fees of HK$3,895 (Companies Registry incorporation fee HK$1,545 and one-year Business Registration fee and levy HK$2,350), document preparation and submission (HK$1,800), the first-year company secretary service at a discounted HK$1,105, and customer due diligence (HK$1,200).
 
 Details are on the Company Incorporation page.
 
@@ -40,7 +40,7 @@ Details are on the Company Incorporation page.
 
 #### 答案
 
-全包 HK$8,000，絕無隱藏收費。費用包括政府費用 HK$3,745（公司註冊費 HK$1,280、法團成立表格存檔費 HK$265 及一年商業登記費 HK$2,200）、文件準備及提交（HK$1,800）、首年公司秘書服務優惠價 HK$1,255，以及客戶盡職審查（HK$1,200）。
+全包 HK$8,000，絕無隱藏收費。費用包括政府費用 HK$3,895（公司註冊處成立公司費用 HK$1,545 及一年商業登記費及徵費 HK$2,350）、文件準備及提交（HK$1,800）、首年公司秘書服務優惠價 HK$1,105，以及客戶盡職審查（HK$1,200）。
 
 詳情請參閱成立香港公司。
 
@@ -66,19 +66,19 @@ Incorporation usually takes about 5 to 7 working days after the documents are su
 
 - Page (English): https://www.prepdy.com/faq.html#faq-04
 - 網頁（中文）: https://www.prepdy.com/faq_zh.html#faq-04
-- Last verified / 最後核實: 2026-11-27
+- Last verified / 最後核實: 2026-12-03
 
 ### English
 
 #### Answer
 
-Yes. A Hong Kong limited company needs at least one shareholder and one director, who can be of any nationality and do not need to live in Hong Kong. Prepdy verifies the identity of directors and shareholders by video call, and can provide the company secretary and the Hong Kong registered office address.
+Yes. A Hong Kong limited company needs at least one shareholder and one director, who can be of any nationality and do not need to live in Hong Kong. Prepdy verifies the identity of directors and shareholders before it acts, and can provide the company secretary and the Hong Kong registered office address.
 
 ### 中文（繁體）
 
 #### 答案
 
-可以。香港有限公司最少需要一名股東及一名董事，可以是任何國籍，亦毋須居於香港。Prepdy 會透過視像通話核實董事及股東身份，並可提供公司秘書及香港註冊地址。
+可以。香港有限公司最少需要一名股東及一名董事，可以是任何國籍，亦毋須居於香港。Prepdy 會在提供服務前核實董事及股東身份，並可提供公司秘書及香港註冊地址。
 
 ## What information is needed to register a Hong Kong company? | 註冊香港公司需要提供甚麼資料？
 
@@ -102,7 +102,7 @@ A proposed English name ending in "Limited" and/or a Chinese name ending in "有
 
 - Page (English): https://www.prepdy.com/faq.html#faq-06
 - 網頁（中文）: https://www.prepdy.com/faq_zh.html#faq-06
-- Last verified / 最後核實: 2026-11-27
+- Last verified / 最後核實: 2026-12-03
 
 ### English
 
@@ -110,7 +110,7 @@ A proposed English name ending in "Limited" and/or a Chinese name ending in "有
 
 HK$4,200 per year. It includes acting as company secretary, filing the Annual Return (including the Companies Registry fee), AGM minutes, maintaining statutory registers, acting as Designated Representative for the Significant Controllers Register, a registered office and business address, and customer due diligence.
 
-The annual Business Registration fee set by the Inland Revenue Department (HK$2,200) is collected with the renewal and paid on your behalf.
+The annual Business Registration fee and levy set by the Inland Revenue Department (HK$2,350 for a one-year certificate from 1 April 2026) is collected with the renewal and paid on your behalf.
 
 ### 中文（繁體）
 
@@ -118,7 +118,7 @@ The annual Business Registration fee set by the Inland Revenue Department (HK$2,
 
 每年 HK$4,200。服務包括擔任公司秘書、提交周年申報表（包括公司註冊處費用）、股東周年大會會議記錄、維持法定登記冊、擔任重要控制人登記冊指定代表、提供註冊辦事處及營業地址，以及客戶盡職審查。
 
-稅務局訂明的每年商業登記費（HK$2,200）會於續期時一併收取，並由我們代為繳交。
+稅務局訂明的每年商業登記費及徵費（2026年4月1日起一年證書為 HK$2,350）會於續期時一併收取，並由我們代為繳交。
 
 ## What is the Significant Controllers Register (SCR)? | 甚麼是重要控制人登記冊？
 
@@ -178,19 +178,19 @@ Most Hong Kong private companies must have their financial statements audited ea
 
 - Page (English): https://www.prepdy.com/faq.html#faq-10
 - 網頁（中文）: https://www.prepdy.com/faq_zh.html#faq-10
-- Last verified / 最後核實: 2026-11-27
+- Last verified / 最後核實: 2026-12-03
 
 ### English
 
 #### Answer
 
-Yes. Prepdy Limited holds Trust or Company Service Provider (TCSP) Licence No. TC009469 issued by the Companies Registry under the Anti-Money Laundering and Counter-Terrorist Financing Ordinance (Cap. 615). As a licensee, Prepdy performs customer due diligence on every client, including identity checks and sanctions screening.
+Yes. Prepdy Limited holds Trust or Company Service Provider (TCSP) Licence No. TC009469 issued by the Companies Registry under the Anti-Money Laundering and Counter-Terrorist Financing Ordinance (Cap. 615). As a licensee, Prepdy must check the identity of each client (customer due diligence) before it acts, and will tell the client which documents it needs.
 
 ### 中文（繁體）
 
 #### 答案
 
-是的。Prepdy Limited 持有公司註冊處根據《打擊洗錢及恐怖分子資金籌集條例》（第615章）發出的信託或公司服務提供者牌照，牌照號碼為 TC009469。作為持牌人，Prepdy 會對每位客戶進行客戶盡職審查，包括身份核實及制裁名單篩查。
+是的。Prepdy Limited 持有公司註冊處根據《打擊洗錢及恐怖分子資金籌集條例》（第615章）發出的信託或公司服務提供者牌照，牌照號碼為 TC009469。作為持牌人，Prepdy 在提供服務前必須核實每位客戶的身份（客戶盡職審查），並會告知客戶所需文件。
 
 ## Can Prepdy help with Hong Kong government funding schemes? | Prepdy 可以協助申請香港政府資助計劃嗎？
 

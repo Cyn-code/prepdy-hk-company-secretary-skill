@@ -3,7 +3,7 @@
 - Page (English): https://www.prepdy.com/guide-re-domiciliation.html
 - 網頁（中文）: https://www.prepdy.com/guide-re-domiciliation_zh.html
 - Forms / 表格: NNC6, NNC3RD, NSC21
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Stage / 階段: Special cases | 特別情況
 
 ### English

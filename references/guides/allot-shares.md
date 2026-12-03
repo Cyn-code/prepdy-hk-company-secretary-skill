@@ -3,7 +3,7 @@
 - Page (English): https://www.prepdy.com/guide-allot-shares.html
 - 網頁（中文）: https://www.prepdy.com/guide-allot-shares_zh.html
 - Forms / 表格: NSC1
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Stage / 階段: Shares and shareholders | 股份及股東
 - Free minutes and resolutions templates (download from the guide page, section "Minutes and resolutions") / 免費會議紀錄及決議範本（於指南網頁下載）: allot shares, application for shares, approve allotment members, share certificate
 

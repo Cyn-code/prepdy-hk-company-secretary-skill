@@ -2,7 +2,7 @@
 
 - Page (English): https://www.prepdy.com/guide-one-member-one-director.html
 - 網頁（中文）: https://www.prepdy.com/guide-one-member-one-director_zh.html
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Stage / 階段: Run the company day to day | 日常運作
 
 ### English

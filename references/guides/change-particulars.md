@@ -3,7 +3,7 @@
 - Page (English): https://www.prepdy.com/guide-change-particulars.html
 - 網頁（中文）: https://www.prepdy.com/guide-change-particulars_zh.html
 - Forms / 表格: ND2B
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Stage / 階段: Change directors or company secretary | 董事及公司秘書變動
 
 ### English

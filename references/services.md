@@ -71,7 +71,7 @@ Tailored advice for start-ups and established companies on incorporating, restru
 
 - Page (English): https://www.prepdy.com/companyincorp.html
 - 網頁（中文）: https://www.prepdy.com/companyincorp_zh.html
-- Last verified / 最後核實: 2026-11-27
+- Last verified / 最後核實: 2026-12-03
 
 ### English
 
@@ -83,20 +83,20 @@ An all-inclusive HK$8,000 package to incorporate a Hong Kong private company lim
 
 | Item | HK$ |
 | --- | --- |
-| Government fees (registration 1,280 + incorporation form 265 + one-year BR 2,200) | 3,745 |
+| Government fees (Companies Registry incorporation fee 1,545 + one-year Business Registration fee and levy 2,350) | 3,895 |
 | Document preparation and submission | 1,800 |
-| First-year company secretary service (discounted) | 1,255 |
+| First-year company secretary service (discounted) | 1,105 |
 | Customer due diligence | 1,200 |
 | **Total** | **8,000** |
 
-The registration plus form fee (HK$1,545) matches the Registry's electronic incorporation fee for a private company limited by shares ([Incorporation fees](https://www.prepdy.com/fees.html#incorporation)).
+HK$1,545 is the Registry's electronic incorporation fee for a private company limited by shares, and HK$2,350 is the IRD fee and levy for a one-year Business Registration certificate from 1 April 2026 ([Incorporation fees](https://www.prepdy.com/fees.html#incorporation)).
 
 #### Process (8 steps)
 
 1. Client submits names, shareholding, IDs and residential addresses.
 2. Prepdy checks name availability.
 3. Due diligence and first drafts of the incorporation documents.
-4. Identity verification by video call with all directors and shareholders.
+4. Identity verification of all directors and shareholders.
 5. Prepdy prepares and submits the incorporation form ([Form NNC1](https://www.cr.gov.hk/en/forms/specified.htm)) and Articles.
 6. Prepdy emails the Certificate of Incorporation, BR and documents to sign; company kit prepared.
 7. Directors and shareholders sign and return scans; Prepdy checks them.
@@ -112,7 +112,7 @@ The registration plus form fee (HK$1,545) matches the Registry's electronic inco
 
 - Page (English): https://www.prepdy.com/companysecretary.html
 - 網頁（中文）: https://www.prepdy.com/companysecretary_zh.html
-- Last verified / 最後核實: 2026-11-27
+- Last verified / 最後核實: 2026-12-03
 
 ### English
 
@@ -123,7 +123,7 @@ Prepdy acts as the company secretary of a Hong Kong limited company for HK$4,200
 #### Price
 
 - HK$4,200 per year. Prepdy notifies the client before the anniversary to confirm renewal.
-- The annual Business Registration fee (HK$2,200, set by the IRD) is added to the same debit note and paid for the client.
+- The annual Business Registration fee and levy (HK$2,350 for a one-year certificate from 1 April 2026, set by the IRD) is added to the same debit note and paid for the client.
 
 ### 中文（繁體）
 

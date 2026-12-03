@@ -2,7 +2,7 @@
 
 - Page (English): https://www.prepdy.com/guide-directors-meetings.html
 - 網頁（中文）: https://www.prepdy.com/guide-directors-meetings_zh.html
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-03
 - Stage / 階段: Run the company day to day | 日常運作
 - Free minutes and resolutions templates (download from the guide page, section "Minutes and resolutions") / 免費會議紀錄及決議範本（於指南網頁下載）: blank directors decision, notice and agenda of board meeting
 
