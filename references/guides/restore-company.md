@@ -2,7 +2,7 @@
 
 - Page (English): https://www.prepdy.com/guide-restore-company.html
 - 網頁（中文）: https://www.prepdy.com/guide-restore-company_zh.html
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Pause, close or restore | 暫停、結束或恢復公司
 
 ### English

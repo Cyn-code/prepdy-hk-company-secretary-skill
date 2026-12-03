@@ -2,7 +2,7 @@
 
 - Page (English): https://www.prepdy.com/guide-protect-addresses.html
 - 網頁（中文）: https://www.prepdy.com/guide-protect-addresses_zh.html
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Change directors or company secretary | 董事及公司秘書變動
 
 ### English

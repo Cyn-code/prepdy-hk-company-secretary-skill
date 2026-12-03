@@ -3,7 +3,7 @@
 - Page (English): https://www.prepdy.com/guide-change-articles.html
 - 網頁（中文）: https://www.prepdy.com/guide-change-articles_zh.html
 - Forms / 表格: NAA1, NAA2, NAA3, NAA4
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Change company details | 更改公司資料
 - Free minutes and resolutions templates (download from the guide page, section "Minutes and resolutions") / 免費會議紀錄及決議範本（於指南網頁下載）: alter articles members, propose alteration of articles
 

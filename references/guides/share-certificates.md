@@ -2,7 +2,7 @@
 
 - Page (English): https://www.prepdy.com/guide-share-certificates.html
 - 網頁（中文）: https://www.prepdy.com/guide-share-certificates_zh.html
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Shares and shareholders | 股份及股東
 - Free minutes and resolutions templates (download from the guide page, section "Minutes and resolutions") / 免費會議紀錄及決議範本（於指南網頁下載）: indemnity for lost share certificate, issue new share certificate, share certificate
 

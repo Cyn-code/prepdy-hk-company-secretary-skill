@@ -3,7 +3,7 @@
 - Page (English): https://www.prepdy.com/guide-non-hong-kong-company.html
 - 網頁（中文）: https://www.prepdy.com/guide-non-hong-kong-company_zh.html
 - Forms / 表格: NN1, NN2, NN3, NN5, NN6, NN7, NN8, NN8C, NN9, NN10, NN11, NN12, NN13, NN14, NN15, NN16
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Special cases | 特別情況
 
 ### English

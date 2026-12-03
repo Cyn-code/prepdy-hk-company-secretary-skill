@@ -2,7 +2,7 @@
 
 - Page (English): https://www.prepdy.com/guide-e-services-portal.html
 - 網頁（中文）: https://www.prepdy.com/guide-e-services-portal_zh.html
-- Last verified / 最後核實: 2026-12-02
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Online tools | 網上工具
 
 ### English
@@ -30,7 +30,7 @@ The e-Services Portal (www.e-services.cr.gov.hk) is the website of the Companies
     - **Digital certificate:** a Hongkong Post e-Cert (Personal) or a Digi-Sign Personal ID-Cert
     - **Certified copy:** a copy of your identity card or passport certified by a solicitor, a practising CPA, a professional company secretary or a licensed TCSP
     - **In person:** bring the printed acknowledgement and the original documents to the e-Services Centre, 13th floor, Queensway Government Offices, 66 Queensway, Hong Kong
-5. Open the activation email, which normally arrives within one hour, and activate the account before the date in the email.
+5. Open the activation email and activate the account before the date in the email. The email normally arrives within one hour after your application is accepted. With iAM Smart or a digital certificate, the application is accepted at once; a certified copy is first checked by a Companies Registry officer during office hours, so allow a day or more. Each service you subscribed to (for example e-Filing) then sends its own notice of commencement to your email, and you can use it after you activate the account.
 6. Log in, and check that your account is linked to your company under Filing > Account Association (the link is automatic when your name and identity number match a director or the company secretary of the company).
 
 #### HOW: Send a form online
@@ -61,7 +61,7 @@ The e-Services Portal (www.e-services.cr.gov.hk) is the website of the Companies
 
 | What | Time limit |
 | --- | --- |
-| Activation email | Normally within one hour after you apply |
+| Activation email | Normally within one hour after your application is accepted (at once with iAM Smart or a digital certificate; a certified copy is checked in office hours first) |
 | Company formed online | Normally within one hour (private company limited by shares, if the name needs no approval) |
 | Form sent online | Normally registered within 12 hours |
 | Electronic certificates | Kept on the portal for 6 months only |
@@ -105,7 +105,7 @@ Example: if the company is formed online on 1 June, download the certificates on
     - **數碼證書：**香港郵政個人電子證書或電子核證服務的個人身份證書
     - **核證副本：**由律師、執業會計師、專業公司秘書或持牌信託或公司服務提供者核證的身份證或護照副本
     - **親身辦理：**帶同已列印的確認通知及文件正本，前往香港金鐘道66號金鐘道政府合署13樓電子服務中心
-5. 打開啟用電郵（一般在一小時內收到），並在電郵所列日期前啟用帳戶。
+5. 打開啟用電郵，並在電郵所列日期前啟用帳戶。啟用電郵一般在申請獲接納後一小時內發出。以「智方便」或數碼證書核實身分，申請即時獲接納；以核證副本核實，須先由公司註冊處人員在辦公時間內審核，請預留一天或以上。您所登記的每項服務（例如電子提交服務）會另行以電郵通知開始使用，啟用帳戶後即可使用。
 6. 登入後，在「提交文件 > 用戶聯繫」確認帳戶已與公司聯繫（如您的姓名及身份證號碼與公司董事或公司秘書的紀錄相同，系統會自動聯繫）。
 
 #### 怎樣做：網上送交表格
@@ -136,7 +136,7 @@ Example: if the company is formed online on 1 June, download the certificates on
 
 | 事項 | 時限 |
 | --- | --- |
-| 啟用電郵 | 一般在申請後一小時內 |
+| 啟用電郵 | 一般在申請獲接納後一小時內（以「智方便」或數碼證書即時接納；核證副本須先在辦公時間內審核） |
 | 網上成立公司 | 一般在一小時內（名稱無需批准的私人股份有限公司） |
 | 網上送交的表格 | 一般在12小時內登記 |
 | 電子證明書 | 只在網站保存6個月 |

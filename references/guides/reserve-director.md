@@ -3,7 +3,7 @@
 - Page (English): https://www.prepdy.com/guide-reserve-director.html
 - 網頁（中文）: https://www.prepdy.com/guide-reserve-director_zh.html
 - Forms / 表格: ND5, ND7, ND8
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Change directors or company secretary | 董事及公司秘書變動
 - Free minutes and resolutions templates (download from the guide page, section "Minutes and resolutions") / 免費會議紀錄及決議範本（於指南網頁下載）: nominate reserve director
 

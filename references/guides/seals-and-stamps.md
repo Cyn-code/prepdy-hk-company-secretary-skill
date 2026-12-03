@@ -2,7 +2,7 @@
 
 - Page (English): https://www.prepdy.com/guide-seals-and-stamps.html
 - 網頁（中文）: https://www.prepdy.com/guide-seals-and-stamps_zh.html
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Set up your company | 成立公司
 - Free minutes and resolutions templates (download from the guide page, section "Minutes and resolutions") / 免費會議紀錄及決議範本（於指南網頁下載）: adopt common seal
 

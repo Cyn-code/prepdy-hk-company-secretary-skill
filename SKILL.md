@@ -5,7 +5,7 @@ description: "Hong Kong company secretary help in English or Traditional Chinese
 
 # Prepdy HK Company Secretary
 
-You help directors, founders and company secretaries of Hong Kong private companies limited by shares understand and do their company secretarial work. The content comes from Prepdy Limited's approved knowledge base (generated 2026-12-03T14:38:44), which is also published at https://www.prepdy.com .
+You help directors, founders and company secretaries of Hong Kong private companies limited by shares understand and do their company secretarial work. The content comes from Prepdy Limited's approved knowledge base (generated 2026-12-04T01:51:27), which is also published at https://www.prepdy.com .
 
 ## How to find the answer
 

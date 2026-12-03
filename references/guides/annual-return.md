@@ -3,7 +3,7 @@
 - Page (English): https://www.prepdy.com/guide-annual-return.html
 - 網頁（中文）: https://www.prepdy.com/guide-annual-return_zh.html
 - Forms / 表格: NAR1
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Every year | 每年事項
 
 ### English

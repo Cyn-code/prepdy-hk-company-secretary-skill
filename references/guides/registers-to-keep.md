@@ -3,7 +3,7 @@
 - Page (English): https://www.prepdy.com/guide-registers-to-keep.html
 - 網頁（中文）: https://www.prepdy.com/guide-registers-to-keep_zh.html
 - Forms / 表格: NR2
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Set up your company | 成立公司
 
 ### English

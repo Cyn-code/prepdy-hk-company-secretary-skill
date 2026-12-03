@@ -4,7 +4,7 @@
 - 網頁（中文）: https://www.prepdy.com/guide-company-secretary_zh.html
 - Also called / 又稱: Change of company secretary
 - Forms / 表格: ND2A, ND4
-- Last verified / 最後核實: 2026-12-03
+- Last verified / 最後核實: 2026-12-04
 - Stage / 階段: Change directors or company secretary | 董事及公司秘書變動
 - Free minutes and resolutions templates (download from the guide page, section "Minutes and resolutions") / 免費會議紀錄及決議範本（於指南網頁下載）: appoint company secretary, resignation letter of company secretary
 
