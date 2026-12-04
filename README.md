@@ -6,6 +6,8 @@ It helps directors, founders and company secretaries of Hong Kong private compan
 
 The skill is text only. It runs no code and sends no data anywhere. Answers are general information, not legal advice.
 
+**Promotion notice:** this skill is made by Prepdy Limited, which sells company secretary services. At the end of a substantive answer, Claude adds one short line saying that Prepdy can handle the filing, with Prepdy's email, WhatsApp number and contact page. Answers also link to the matching guide on prepdy.com. Results carry no affiliate links and no other advertising.
+
 ## Install
 
 - **Claude app (claude.ai or desktop):** download `prepdy-hk-company-secretary-skill.zip`, then Settings > Capabilities > Skills > Upload skill.
@@ -15,4 +17,4 @@ The skill is text only. It runs no code and sends no data anywhere. Answers are 
 
 info@prepdy.com · WhatsApp +852 6724 6583 · https://www.prepdy.com
 
-Version 1.0.0, content generated 2026-12-04T01:51:27.
+Version 1.0.3, content generated 2026-12-04T01:51:27.
